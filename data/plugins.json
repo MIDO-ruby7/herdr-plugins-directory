@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 18:22 UTC",
+  "generated_at": "2026-12-09 11:19 UTC",
   "source": "GitHub repositories tagged `herdr-plugin`",
   "categories": [
     {
@@ -173,7 +173,7 @@
       "url": "https://github.com/zenbu-labs/terminal-browser",
       "description": "A real browser inside your terminal",
       "note": "",
-      "stars": 5301,
+      "stars": 5318,
       "language": "Rust",
       "tags": [
         "browser",
@@ -187,7 +187,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-12-08T18:21:53Z",
+      "pushed_at": "2026-12-09T06:00:48Z",
       "install": "herdr plugin install zenbu-labs/terminal-browser"
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://github.com/strukto-ai/mirage",
       "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
       "note": "",
-      "stars": 4024,
+      "stars": 4028,
       "language": "TypeScript",
       "tags": [
         "agent-sandbox",
@@ -211,7 +211,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-08T13:08:12Z",
+      "pushed_at": "2026-12-09T09:48:13Z",
       "install": "herdr plugin install strukto-ai/mirage"
     },
     {
@@ -221,7 +221,7 @@
       "url": "https://github.com/ovis-sh/ovis",
       "description": "Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.",
       "note": "",
-      "stars": 2370,
+      "stars": 2376,
       "language": "TypeScript",
       "tags": [
         "agentic-coding",
@@ -235,7 +235,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-08T18:20:44Z",
+      "pushed_at": "2026-12-09T11:09:23Z",
       "install": "herdr plugin install ovis-sh/ovis"
     },
     {
@@ -245,7 +245,7 @@
       "url": "https://github.com/zenbu-labs/terminal-code",
       "description": "VS Code in the terminal",
       "note": "",
-      "stars": 2320,
+      "stars": 2321,
       "language": "TypeScript",
       "tags": [
         "cli",
@@ -265,7 +265,7 @@
       "url": "https://github.com/AltanS/collie",
       "description": "Herdr and Rex mobile app for Android and iPhone. ColliePWA shows Claude Code, Codex, OpenCode or pi on your phone: read the chat or the screen, reply by text or voice, get push alerts. Self-hosted PWA, no account, no app store. Herdr is fully supported; Rex, tmux and zellij are experimental.",
       "note": "",
-      "stars": 1744,
+      "stars": 1745,
       "language": "TypeScript",
       "tags": [
         "agent-orchestration",
@@ -279,7 +279,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-08T16:17:06Z",
+      "pushed_at": "2026-12-09T09:52:14Z",
       "install": "herdr plugin install AltanS/collie"
     },
     {
@@ -289,7 +289,7 @@
       "url": "https://github.com/openclaw/crabbox",
       "description": "Crabbox: warm a box, sync the diff, run the suite.",
       "note": "",
-      "stars": 1562,
+      "stars": 1563,
       "language": "Go",
       "tags": [
         "agent-skills",
@@ -298,7 +298,7 @@
       ],
       "category": "review",
       "also": [],
-      "pushed_at": "2026-12-08T18:16:44Z",
+      "pushed_at": "2026-12-09T10:25:27Z",
       "install": "herdr plugin install openclaw/crabbox"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://github.com/eugenioenko/ttt",
       "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
       "note": "",
-      "stars": 1254,
+      "stars": 1260,
       "language": "Go",
       "tags": [
         "cli",
@@ -322,7 +322,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-08T07:19:36Z",
+      "pushed_at": "2026-12-09T05:52:57Z",
       "install": "herdr plugin install eugenioenko/ttt"
     },
     {
@@ -332,7 +332,7 @@
       "url": "https://github.com/furkankly/zoetrope",
       "description": "Watch a Claude Code or Codex session as a live flow graph, in your terminal or your browser.",
       "note": "",
-      "stars": 1238,
+      "stars": 1239,
       "language": "Rust",
       "tags": [
         "agent-visualization",
@@ -356,7 +356,7 @@
       "url": "https://github.com/persiyanov/herdr-reviewr",
       "description": "Review your agent's diff in a terminal pane and send comments back to Claude Code, Codex, OpenCode or Pi. A herdr plugin.",
       "note": "",
-      "stars": 1052,
+      "stars": 1053,
       "language": "Rust",
       "tags": [
         "agentic-coding",
@@ -380,7 +380,7 @@
       "url": "https://github.com/ZingerLittleBee/Heeler",
       "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "note": "",
-      "stars": 1000,
+      "stars": 1005,
       "language": "Swift",
       "tags": [
         "claude-code",
@@ -394,7 +394,7 @@
       ],
       "category": "notify",
       "also": [],
-      "pushed_at": "2026-12-08T18:09:23Z",
+      "pushed_at": "2026-12-09T11:13:46Z",
       "install": "herdr plugin install ZingerLittleBee/Heeler"
     },
     {
@@ -404,7 +404,7 @@
       "url": "https://github.com/plannotator/herdr-annotate",
       "description": "Annotate terminal text, review documents and agent replies in Herdr, and send the feedback straight back to the agent.",
       "note": "",
-      "stars": 825,
+      "stars": 826,
       "language": "Rust",
       "tags": [
         "annotation",
@@ -423,7 +423,7 @@
       "url": "https://github.com/babarot/dotfiles",
       "description": "A repository that gathered files starting with dot",
       "note": "",
-      "stars": 780,
+      "stars": 781,
       "language": "Nix",
       "tags": [
         "dotfiles",
@@ -432,7 +432,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-07T12:01:56Z",
+      "pushed_at": "2026-12-09T10:41:29Z",
       "install": "herdr plugin install babarot/dotfiles"
     },
     {
@@ -465,7 +465,7 @@
       "url": "https://github.com/madarco/agentbox",
       "description": "Run multiple agents in parallel sandboxed VMs, with a single command, on your PC or in the cloud",
       "note": "",
-      "stars": 594,
+      "stars": 595,
       "language": "TypeScript",
       "tags": [
         "claude",
@@ -479,7 +479,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-07T16:02:04Z",
+      "pushed_at": "2026-12-09T11:14:37Z",
       "install": "herdr plugin install madarco/agentbox"
     },
     {
@@ -489,7 +489,7 @@
       "url": "https://github.com/alexarthurs/herdr-sidebar",
       "description": "VS Code-style sidebar for the herdr: file explorer + git source control in one pane — syntax-highlighted previews, VS Code-style diffs, GitLens-style drawers, AI commit messages",
       "note": "",
-      "stars": 568,
+      "stars": 570,
       "language": "Rust",
       "tags": [
         "git",
@@ -524,13 +524,35 @@
       "install": "herdr plugin install dcolinmorgan/herdr-remote"
     },
     {
+      "full_name": "ChmaraX/herdr-nvim",
+      "name": "herdr-nvim",
+      "owner": "ChmaraX",
+      "url": "https://github.com/ChmaraX/herdr-nvim",
+      "description": "Neovim, fully integrated into your herdr workspace",
+      "note": "",
+      "stars": 405,
+      "language": "Rust",
+      "tags": [
+        "herdr-mod",
+        "lua",
+        "neovim",
+        "nvim",
+        "nvim-plugin",
+        "rust"
+      ],
+      "category": "files",
+      "also": [],
+      "pushed_at": "2026-12-07T17:30:18Z",
+      "install": "herdr plugin install ChmaraX/herdr-nvim"
+    },
+    {
       "full_name": "0cv/herdr-mobile-relay",
       "name": "herdr-mobile-relay",
       "owner": "0cv",
       "url": "https://github.com/0cv/herdr-mobile-relay",
       "description": "Approve and monitor Herdr and Rex agents remotely from your phone, a mobile web app for Android/iOS smartphones with push notifications, QR setup, and multi-computer relays over Cloudflare, WebRTC or Tailscale connections.",
       "note": "",
-      "stars": 402,
+      "stars": 403,
       "language": "TypeScript",
       "tags": [
         "android",
@@ -546,28 +568,6 @@
       "also": [],
       "pushed_at": "2026-12-08T01:11:18Z",
       "install": "herdr plugin install 0cv/herdr-mobile-relay"
-    },
-    {
-      "full_name": "ChmaraX/herdr-nvim",
-      "name": "herdr-nvim",
-      "owner": "ChmaraX",
-      "url": "https://github.com/ChmaraX/herdr-nvim",
-      "description": "Neovim, fully integrated into your herdr workspace",
-      "note": "",
-      "stars": 402,
-      "language": "Rust",
-      "tags": [
-        "herdr-mod",
-        "lua",
-        "neovim",
-        "nvim",
-        "nvim-plugin",
-        "rust"
-      ],
-      "category": "files",
-      "also": [],
-      "pushed_at": "2026-12-07T17:30:18Z",
-      "install": "herdr plugin install ChmaraX/herdr-nvim"
     },
     {
       "full_name": "cloudmanic/herdr-plus",
@@ -593,7 +593,7 @@
       "url": "https://github.com/osolmaz/pi-workflows",
       "description": "Workflow engine, JSON control-flow tool, and live terminal viewer for the pi coding agent",
       "note": "",
-      "stars": 372,
+      "stars": 373,
       "language": "TypeScript",
       "tags": [
         "typescript"
@@ -610,7 +610,7 @@
       "url": "https://github.com/ogulcancelik/herdr-browser",
       "description": "Render a real Chromium view inside a Herdr pane and drive it over CDP.",
       "note": "",
-      "stars": 364,
+      "stars": 365,
       "language": "TypeScript",
       "tags": [
         "browser",
@@ -633,7 +633,7 @@
       "url": "https://github.com/uwuclxdy/clauth",
       "description": "Claude Code multi-account manager, usage monitor (CLI, TUI & cross-account delegation via MCP)",
       "note": "",
-      "stars": 362,
+      "stars": 363,
       "language": "Rust",
       "tags": [
         "account-manager",
@@ -647,7 +647,7 @@
       ],
       "category": "monitor",
       "also": [],
-      "pushed_at": "2026-12-08T13:39:04Z",
+      "pushed_at": "2026-12-09T02:09:00Z",
       "install": "herdr plugin install uwuclxdy/clauth"
     },
     {
@@ -657,7 +657,7 @@
       "url": "https://github.com/nicosuave/memex",
       "description": "Search Claude Code, Codex, Pi, OpenCode, Github Copilot & Cursor transcripts. Resume sessions. Track tokens.",
       "note": "",
-      "stars": 338,
+      "stars": 339,
       "language": "Rust",
       "tags": [
         "bm25",
@@ -684,7 +684,7 @@
       "url": "https://github.com/powerfooI/roamgate",
       "description": "A Herdr client for any screen. Control terminals, monitor coding agents, and review files and diffs from desktop or mobile.",
       "note": "",
-      "stars": 329,
+      "stars": 330,
       "language": "TypeScript",
       "tags": [
         "ai-agents",
@@ -737,7 +737,7 @@
       "url": "https://github.com/kryptamine/herdr-auto-title",
       "description": "Automatically name Herdr tabs and panes from your current work: Git branch, running process, and Claude Code, Codex, Pi, Grok, Hermes and Antigravity sessions. No LLM, no external service.",
       "note": "",
-      "stars": 316,
+      "stars": 318,
       "language": "Go",
       "tags": [
         "antigravity",
@@ -753,7 +753,7 @@
       "also": [
         "naming"
       ],
-      "pushed_at": "2026-12-07T03:30:34Z",
+      "pushed_at": "2026-12-09T07:18:25Z",
       "install": "herdr plugin install kryptamine/herdr-auto-title"
     },
     {
@@ -1001,7 +1001,7 @@
       "url": "https://github.com/aemrebarut/herdr-dagr",
       "description": "Your agent swarm as a live DAG: an orchestration graph with attempts, review gates, and evidence, in a herdr split pane.",
       "note": "",
-      "stars": 157,
+      "stars": 158,
       "language": "Rust",
       "tags": [
         "agents",
@@ -1103,7 +1103,7 @@
       "url": "https://github.com/IvoryHeart/herdr-world",
       "description": "Herdr World — visualize agent work in Office, Tree, Graph, and Spaces; control Herdr agents across local and SSH hosts.",
       "note": "",
-      "stars": 109,
+      "stars": 113,
       "language": "TypeScript",
       "tags": [
         "agent-runtime",
@@ -1117,7 +1117,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-08T18:21:51Z",
+      "pushed_at": "2026-12-08T21:18:53Z",
       "install": "herdr plugin install IvoryHeart/herdr-world"
     },
     {
@@ -1261,7 +1261,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-08T18:09:24Z",
+      "pushed_at": "2026-12-09T10:25:18Z",
       "install": "herdr plugin install edmundmiller/dotfiles"
     },
     {
@@ -1271,7 +1271,7 @@
       "url": "https://github.com/lamngockhuong/termote",
       "description": "Self-hosted PWA to control Claude Code, Codex, GitHub Copilot or any terminal from your phone or desktop. Single Go binary streaming tmux/psmux/Herdr sessions to xterm.js, native or in a container.",
       "note": "",
-      "stars": 79,
+      "stars": 80,
       "language": "TypeScript",
       "tags": [
         "ai-coding-agent",
@@ -1285,7 +1285,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-08T16:17:13Z",
+      "pushed_at": "2026-12-09T11:17:25Z",
       "install": "herdr plugin install lamngockhuong/termote"
     },
     {
@@ -1295,7 +1295,7 @@
       "url": "https://github.com/iurysza/herdr-tab-smart-rename",
       "description": "Generates context-aware workspace and tab names for Herdr.",
       "note": "",
-      "stars": 78,
+      "stars": 79,
       "language": "TypeScript",
       "tags": [
         "ai",
@@ -1305,7 +1305,7 @@
       ],
       "category": "naming",
       "also": [],
-      "pushed_at": "2026-12-07T03:48:11Z",
+      "pushed_at": "2026-12-09T09:46:08Z",
       "install": "herdr plugin install iurysza/herdr-tab-smart-rename"
     },
     {
@@ -1322,7 +1322,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-11-28T15:22:15Z",
+      "pushed_at": "2026-12-08T20:40:07Z",
       "install": "herdr plugin install aigorahub/herdr-lantern"
     },
     {
@@ -1348,7 +1348,7 @@
       "also": [
         "layout"
       ],
-      "pushed_at": "2026-12-07T11:24:39Z",
+      "pushed_at": "2026-12-09T04:35:28Z",
       "install": "herdr plugin install senna-lang/herdr-agent-usage"
     },
     {
@@ -1458,13 +1458,30 @@
       "install": "herdr plugin install fkiene/llmtrim-herdr"
     },
     {
+      "full_name": "MattJColes/herdr-web-browser",
+      "name": "herdr-web-browser",
+      "owner": "MattJColes",
+      "url": "https://github.com/MattJColes/herdr-web-browser",
+      "description": "A web browser beside your coding agent: previews, page debugging and Chrome logins, built into herdr",
+      "note": "",
+      "stars": 62,
+      "language": "Rust",
+      "tags": [
+        "rust"
+      ],
+      "category": "files",
+      "also": [],
+      "pushed_at": "2026-12-07T16:49:25Z",
+      "install": "herdr plugin install MattJColes/herdr-web-browser"
+    },
+    {
       "full_name": "ericbust/namedrop",
       "name": "namedrop",
       "owner": "ericbust",
       "url": "https://github.com/ericbust/namedrop",
       "description": "@mentions for Codex, Claude Code, and your terminal. Name the agents in your Herdr or Rex (beta) panes, hand work between them, and follow every thread in Channels from your browser or phone.",
       "note": "",
-      "stars": 59,
+      "stars": 60,
       "language": "Rust",
       "tags": [
         "agent-collaboration",
@@ -1480,25 +1497,8 @@
       "also": [
         "remote"
       ],
-      "pushed_at": "2026-12-08T15:30:22Z",
+      "pushed_at": "2026-12-09T04:20:32Z",
       "install": "herdr plugin install ericbust/namedrop"
-    },
-    {
-      "full_name": "MattJColes/herdr-web-browser",
-      "name": "herdr-web-browser",
-      "owner": "MattJColes",
-      "url": "https://github.com/MattJColes/herdr-web-browser",
-      "description": "A web browser beside your coding agent: previews, page debugging and Chrome logins, built into herdr",
-      "note": "",
-      "stars": 59,
-      "language": "Rust",
-      "tags": [
-        "rust"
-      ],
-      "category": "files",
-      "also": [],
-      "pushed_at": "2026-12-07T16:49:25Z",
-      "install": "herdr plugin install MattJColes/herdr-web-browser"
     },
     {
       "full_name": "sh1ma/herdr-auto-title",
@@ -1578,7 +1578,7 @@
       "url": "https://github.com/fullerzz/herdr-plugin-sesh",
       "description": "Sesh-style workspace picker TUI for Herdr. Integrates with zoxide to create workspaces from commonly used directories.",
       "note": "",
-      "stars": 53,
+      "stars": 54,
       "language": "Go",
       "tags": [
         "bubbletea",
@@ -1592,7 +1592,7 @@
       "also": [
         "layout"
       ],
-      "pushed_at": "2026-12-08T09:01:41Z",
+      "pushed_at": "2026-12-09T07:16:57Z",
       "install": "herdr plugin install fullerzz/herdr-plugin-sesh"
     },
     {
@@ -1847,6 +1847,32 @@
       "install": "herdr plugin install fivetaku/whosup"
     },
     {
+      "full_name": "junghan0611/entwurf",
+      "name": "entwurf",
+      "owner": "junghan0611",
+      "url": "https://github.com/junghan0611/entwurf",
+      "description": "Connect independent agent sessions across workbenches. Open new siblings, and find, resume, or message the same sibling by garden ID—without replacing its native harness.",
+      "note": "",
+      "stars": 41,
+      "language": "TypeScript",
+      "tags": [
+        "acp",
+        "agent-collaboration",
+        "agent-communication",
+        "agent-to-agent",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "codex"
+      ],
+      "category": "agents",
+      "also": [
+        "session"
+      ],
+      "pushed_at": "2026-12-09T09:25:10Z",
+      "install": "herdr plugin install junghan0611/entwurf"
+    },
+    {
       "full_name": "brogrammerMW/herdr-voice",
       "name": "herdr-voice",
       "owner": "brogrammerMW",
@@ -1864,32 +1890,6 @@
       "also": [],
       "pushed_at": "2026-09-26T21:05:01Z",
       "install": "herdr plugin install brogrammerMW/herdr-voice"
-    },
-    {
-      "full_name": "junghan0611/entwurf",
-      "name": "entwurf",
-      "owner": "junghan0611",
-      "url": "https://github.com/junghan0611/entwurf",
-      "description": "Connect independent agent sessions across workbenches. Open new siblings, and find, resume, or message the same sibling by garden ID—without replacing its native harness.",
-      "note": "",
-      "stars": 40,
-      "language": "TypeScript",
-      "tags": [
-        "acp",
-        "agent-collaboration",
-        "agent-communication",
-        "agent-to-agent",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "codex"
-      ],
-      "category": "agents",
-      "also": [
-        "session"
-      ],
-      "pushed_at": "2026-12-07T23:03:36Z",
-      "install": "herdr plugin install junghan0611/entwurf"
     },
     {
       "full_name": "rjyo/herdr-window-title-sync",
@@ -2007,6 +2007,30 @@
       "also": [],
       "pushed_at": "2026-08-19T14:13:28Z",
       "install": "herdr plugin install speardragon/herdr-yazi"
+    },
+    {
+      "full_name": "CodeForBreakfast/beady-eye",
+      "name": "beady-eye",
+      "owner": "CodeForBreakfast",
+      "url": "https://github.com/CodeForBreakfast/beady-eye",
+      "description": "Draws the work in your beads trackers as trees, with what each agent is doing beside the bead it works. It also watches beads for whatever waits on them, and settles beads that wait on GitHub.",
+      "note": "",
+      "stars": 35,
+      "language": "Rust",
+      "tags": [
+        "agents",
+        "beads",
+        "claude-code",
+        "claude-code-plugin",
+        "github",
+        "issue-tracker",
+        "rust",
+        "terminal"
+      ],
+      "category": "forge",
+      "also": [],
+      "pushed_at": "2026-12-09T04:55:52Z",
+      "install": "herdr plugin install CodeForBreakfast/beady-eye"
     },
     {
       "full_name": "eliasstravik/herdr-agent-progress",
@@ -2145,28 +2169,22 @@
       "install": "herdr plugin install yankewei/herdr-focus-notify"
     },
     {
-      "full_name": "CodeForBreakfast/beady-eye",
-      "name": "beady-eye",
-      "owner": "CodeForBreakfast",
-      "url": "https://github.com/CodeForBreakfast/beady-eye",
-      "description": "Draws the work in your beads trackers as trees, with what each agent is doing beside the bead it works. It also watches beads for whatever waits on them, and settles beads that wait on GitHub.",
+      "full_name": "plannotator/herdr-plannotator",
+      "name": "herdr-plannotator",
+      "owner": "plannotator",
+      "url": "https://github.com/plannotator/herdr-plannotator",
+      "description": "Open Plannotator reviews inside Herdr Browser panes.",
       "note": "",
       "stars": 33,
-      "language": "Rust",
+      "language": "TypeScript",
       "tags": [
-        "agents",
-        "beads",
-        "claude-code",
-        "claude-code-plugin",
-        "github",
-        "issue-tracker",
-        "rust",
-        "terminal"
+        "plannotator",
+        "typescript"
       ],
-      "category": "forge",
+      "category": "review",
       "also": [],
-      "pushed_at": "2026-12-08T15:57:40Z",
-      "install": "herdr plugin install CodeForBreakfast/beady-eye"
+      "pushed_at": "2026-07-29T17:43:36Z",
+      "install": "herdr plugin install plannotator/herdr-plannotator"
     },
     {
       "full_name": "Tyru5/herdr-floax",
@@ -2203,24 +2221,6 @@
       "also": [],
       "pushed_at": "2026-12-08T16:00:38Z",
       "install": "herdr plugin install 0xGosu/herdr-auto-pilot"
-    },
-    {
-      "full_name": "plannotator/herdr-plannotator",
-      "name": "herdr-plannotator",
-      "owner": "plannotator",
-      "url": "https://github.com/plannotator/herdr-plannotator",
-      "description": "Open Plannotator reviews inside Herdr Browser panes.",
-      "note": "",
-      "stars": 32,
-      "language": "TypeScript",
-      "tags": [
-        "plannotator",
-        "typescript"
-      ],
-      "category": "review",
-      "also": [],
-      "pushed_at": "2026-07-29T17:43:36Z",
-      "install": "herdr plugin install plannotator/herdr-plannotator"
     },
     {
       "full_name": "Unayung/herdr-watch",
@@ -2353,7 +2353,7 @@
       "also": [
         "layout"
       ],
-      "pushed_at": "2026-12-08T06:37:04Z",
+      "pushed_at": "2026-12-09T06:16:28Z",
       "install": "herdr plugin install kccarlos/herdr-sheepdog"
     },
     {
@@ -2424,7 +2424,7 @@
       "also": [
         "text"
       ],
-      "pushed_at": "2026-12-07T09:32:29Z",
+      "pushed_at": "2026-12-08T22:21:40Z",
       "install": "herdr plugin install vladar107/claudescope"
     },
     {
@@ -2669,7 +2669,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-08T00:49:55Z",
+      "pushed_at": "2026-12-09T04:23:40Z",
       "install": "herdr plugin install Tomyail/herdr-connect"
     },
     {
@@ -3214,7 +3214,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-08T18:21:33Z",
+      "pushed_at": "2026-12-09T03:49:54Z",
       "install": "herdr plugin install decocms/chat"
     },
     {
@@ -3696,7 +3696,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-12-08T01:59:09Z",
+      "pushed_at": "2026-12-08T18:23:00Z",
       "install": "herdr plugin install MIDO-ruby7/herdr-plugins-directory"
     },
     {
@@ -4095,6 +4095,26 @@
       "install": "herdr plugin install RZfive/fangyang-le"
     },
     {
+      "full_name": "second-state/vibetty",
+      "name": "vibetty",
+      "owner": "second-state",
+      "url": "https://github.com/second-state/vibetty",
+      "description": "Share a live AI agent terminal to smart hardware (vibekeys, vibewatch, etc.) over MQTT; can also be used as a Herdr plugin.",
+      "note": "",
+      "stars": 12,
+      "language": "Rust",
+      "tags": [
+        "claude-code",
+        "codex",
+        "vibecoding",
+        "rust"
+      ],
+      "category": "agents",
+      "also": [],
+      "pushed_at": "2026-12-02T11:04:01Z",
+      "install": "herdr plugin install second-state/vibetty"
+    },
+    {
       "full_name": "v1k45/bigtty",
       "name": "bigtty",
       "owner": "v1k45",
@@ -4141,6 +4161,23 @@
       "also": [],
       "pushed_at": "2026-12-05T14:26:10Z",
       "install": "herdr plugin install wilbeibi/herdr-catchup"
+    },
+    {
+      "full_name": "aashishd/herdr-agent-messenger",
+      "name": "herdr-agent-messenger",
+      "owner": "aashishd",
+      "url": "https://github.com/aashishd/herdr-agent-messenger",
+      "description": "Send focused, self-contained messages between AI agents running in live Herdr panes, so one agent can coordinate work with another without sharing its full context.",
+      "note": "",
+      "stars": 11,
+      "language": "Python",
+      "tags": [
+        "python"
+      ],
+      "category": "agents",
+      "also": [],
+      "pushed_at": "2026-10-09T04:26:48Z",
+      "install": "herdr plugin install aashishd/herdr-agent-messenger"
     },
     {
       "full_name": "afogel/shepherdr",
@@ -4378,26 +4415,6 @@
       "install": "herdr plugin install ryonakae/shepherd"
     },
     {
-      "full_name": "second-state/vibetty",
-      "name": "vibetty",
-      "owner": "second-state",
-      "url": "https://github.com/second-state/vibetty",
-      "description": "Share a live AI agent terminal to smart hardware (vibekeys, vibewatch, etc.) over MQTT; can also be used as a Herdr plugin.",
-      "note": "",
-      "stars": 11,
-      "language": "Rust",
-      "tags": [
-        "claude-code",
-        "codex",
-        "vibecoding",
-        "rust"
-      ],
-      "category": "agents",
-      "also": [],
-      "pushed_at": "2026-12-02T11:04:01Z",
-      "install": "herdr plugin install second-state/vibetty"
-    },
-    {
       "full_name": "thuanlm215/advanced-herdr-file-viewer",
       "name": "advanced-herdr-file-viewer",
       "owner": "thuanlm215",
@@ -4416,23 +4433,6 @@
       "also": [],
       "pushed_at": "2026-09-29T15:12:23Z",
       "install": "herdr plugin install thuanlm215/advanced-herdr-file-viewer"
-    },
-    {
-      "full_name": "aashishd/herdr-agent-messenger",
-      "name": "herdr-agent-messenger",
-      "owner": "aashishd",
-      "url": "https://github.com/aashishd/herdr-agent-messenger",
-      "description": "Send focused, self-contained messages between AI agents running in live Herdr panes, so one agent can coordinate work with another without sharing its full context.",
-      "note": "",
-      "stars": 10,
-      "language": "Python",
-      "tags": [
-        "python"
-      ],
-      "category": "agents",
-      "also": [],
-      "pushed_at": "2026-10-09T04:26:48Z",
-      "install": "herdr plugin install aashishd/herdr-agent-messenger"
     },
     {
       "full_name": "crierr/herdr-arrange",
@@ -4545,7 +4545,7 @@
       ],
       "category": "navigate",
       "also": [],
-      "pushed_at": "2026-12-07T08:33:14Z",
+      "pushed_at": "2026-12-09T02:48:49Z",
       "install": "herdr plugin install wapenshaw/herdr-customize"
     },
     {
@@ -4691,7 +4691,7 @@
       ],
       "category": "navigate",
       "also": [],
-      "pushed_at": "2026-12-07T07:14:50Z",
+      "pushed_at": "2026-12-09T08:10:33Z",
       "install": "herdr plugin install maro114510/herdr-toggle-popup"
     },
     {
@@ -4714,7 +4714,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-07T00:42:16Z",
+      "pushed_at": "2026-12-09T09:44:22Z",
       "install": "herdr plugin install marvingygas/spoolway"
     },
     {
@@ -4923,6 +4923,30 @@
       "install": "herdr plugin install aorumbayev/herdr-canvas"
     },
     {
+      "full_name": "bojackduy/nvim-herdr-navigation",
+      "name": "nvim-herdr-navigation",
+      "owner": "bojackduy",
+      "url": "https://github.com/bojackduy/nvim-herdr-navigation",
+      "description": "vim-tmux-navigator style ctrl+h/j/k/l navigation between Neovim splits and Herdr panes",
+      "note": "",
+      "stars": 8,
+      "language": "Lua",
+      "tags": [
+        "keyboard-shortcuts",
+        "lazyvim",
+        "lua",
+        "navigation",
+        "neovim",
+        "neovim-plugin",
+        "pane-navigation",
+        "split-navigation"
+      ],
+      "category": "navigate",
+      "also": [],
+      "pushed_at": "2026-07-20T08:00:52Z",
+      "install": "herdr plugin install bojackduy/nvim-herdr-navigation"
+    },
+    {
       "full_name": "flowy11/agent-panel",
       "name": "agent-panel",
       "owner": "flowy11",
@@ -4966,6 +4990,27 @@
       ],
       "pushed_at": "2026-11-27T16:53:15Z",
       "install": "herdr plugin install hxreborn/herdr-transcripts"
+    },
+    {
+      "full_name": "ismaelosuna7824/herdr-file-viewer",
+      "name": "herdr-file-viewer",
+      "owner": "ismaelosuna7824",
+      "url": "https://github.com/ismaelosuna7824/herdr-file-viewer",
+      "description": "A keyboard-driven file explorer, code viewer and git client in a single Herdr pane — Go + Bubble Tea.",
+      "note": "",
+      "stars": 8,
+      "language": "Go",
+      "tags": [
+        "bubbletea",
+        "git",
+        "golang",
+        "tui",
+        "go"
+      ],
+      "category": "files",
+      "also": [],
+      "pushed_at": "2026-08-08T03:04:31Z",
+      "install": "herdr plugin install ismaelosuna7824/herdr-file-viewer"
     },
     {
       "full_name": "JacquesvanWyk/herdr-linear",
@@ -5207,6 +5252,29 @@
       "install": "herdr plugin install quicktui/quicktui-herdr"
     },
     {
+      "full_name": "rvalledorjr/herdr-fresh",
+      "name": "herdr-fresh",
+      "owner": "rvalledorjr",
+      "url": "https://github.com/rvalledorjr/herdr-fresh",
+      "description": "A herdr plugin that runs Fresh, the terminal IDE, as a file viewer and editor inside a herdr pane.",
+      "note": "",
+      "stars": 8,
+      "language": "Shell",
+      "tags": [
+        "developer-tools",
+        "editor",
+        "fresh",
+        "ide",
+        "terminal",
+        "tui",
+        "shell"
+      ],
+      "category": "files",
+      "also": [],
+      "pushed_at": "2026-07-17T02:44:20Z",
+      "install": "herdr plugin install rvalledorjr/herdr-fresh"
+    },
+    {
       "full_name": "sachin-philip/herdr-marks-as-unread",
       "name": "herdr-marks-as-unread",
       "owner": "sachin-philip",
@@ -5425,6 +5493,23 @@
       "install": "herdr plugin install AkashJana18/herdr-scratch"
     },
     {
+      "full_name": "alepar/herdr-threads",
+      "name": "herdr-threads",
+      "owner": "alepar",
+      "url": "https://github.com/alepar/herdr-threads",
+      "description": "durable group threads (aka message inbox) for your agents, cross-harness and cross-machine",
+      "note": "",
+      "stars": 7,
+      "language": "Rust",
+      "tags": [
+        "rust"
+      ],
+      "category": "agents",
+      "also": [],
+      "pushed_at": "2026-12-08T18:43:33Z",
+      "install": "herdr plugin install alepar/herdr-threads"
+    },
+    {
       "full_name": "bcihanc/herdr-claude-session-title",
       "name": "herdr-claude-session-title",
       "owner": "bcihanc",
@@ -5440,30 +5525,6 @@
       "also": [],
       "pushed_at": "2026-07-11T13:04:47Z",
       "install": "herdr plugin install bcihanc/herdr-claude-session-title"
-    },
-    {
-      "full_name": "bojackduy/nvim-herdr-navigation",
-      "name": "nvim-herdr-navigation",
-      "owner": "bojackduy",
-      "url": "https://github.com/bojackduy/nvim-herdr-navigation",
-      "description": "vim-tmux-navigator style ctrl+h/j/k/l navigation between Neovim splits and Herdr panes",
-      "note": "",
-      "stars": 7,
-      "language": "Lua",
-      "tags": [
-        "keyboard-shortcuts",
-        "lazyvim",
-        "lua",
-        "navigation",
-        "neovim",
-        "neovim-plugin",
-        "pane-navigation",
-        "split-navigation"
-      ],
-      "category": "navigate",
-      "also": [],
-      "pushed_at": "2026-07-20T08:00:52Z",
-      "install": "herdr plugin install bojackduy/nvim-herdr-navigation"
     },
     {
       "full_name": "CiroFeliu/Taxilane",
@@ -5713,27 +5774,6 @@
       "install": "herdr plugin install husniadil/herdr-swipe"
     },
     {
-      "full_name": "ismaelosuna7824/herdr-file-viewer",
-      "name": "herdr-file-viewer",
-      "owner": "ismaelosuna7824",
-      "url": "https://github.com/ismaelosuna7824/herdr-file-viewer",
-      "description": "A keyboard-driven file explorer, code viewer and git client in a single Herdr pane — Go + Bubble Tea.",
-      "note": "",
-      "stars": 7,
-      "language": "Go",
-      "tags": [
-        "bubbletea",
-        "git",
-        "golang",
-        "tui",
-        "go"
-      ],
-      "category": "files",
-      "also": [],
-      "pushed_at": "2026-08-08T03:04:31Z",
-      "install": "herdr plugin install ismaelosuna7824/herdr-file-viewer"
-    },
-    {
       "full_name": "joelhooks/herdr-pings",
       "name": "herdr-pings",
       "owner": "joelhooks",
@@ -5863,7 +5903,7 @@
       ],
       "category": "worktree",
       "also": [],
-      "pushed_at": "2026-12-03T13:32:17Z",
+      "pushed_at": "2026-12-08T21:31:00Z",
       "install": "herdr plugin install lamngockhuong/herdr-worktree-setup"
     },
     {
@@ -6052,29 +6092,6 @@
       "install": "herdr plugin install Razz21/herdr-devserver-status"
     },
     {
-      "full_name": "rvalledorjr/herdr-fresh",
-      "name": "herdr-fresh",
-      "owner": "rvalledorjr",
-      "url": "https://github.com/rvalledorjr/herdr-fresh",
-      "description": "A herdr plugin that runs Fresh, the terminal IDE, as a file viewer and editor inside a herdr pane.",
-      "note": "",
-      "stars": 7,
-      "language": "Shell",
-      "tags": [
-        "developer-tools",
-        "editor",
-        "fresh",
-        "ide",
-        "terminal",
-        "tui",
-        "shell"
-      ],
-      "category": "files",
-      "also": [],
-      "pushed_at": "2026-07-17T02:44:20Z",
-      "install": "herdr plugin install rvalledorjr/herdr-fresh"
-    },
-    {
       "full_name": "ShankyJS/herdr-space-scoped-agents",
       "name": "herdr-space-scoped-agents",
       "owner": "ShankyJS",
@@ -6114,7 +6131,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-07T20:32:20Z",
+      "pushed_at": "2026-12-09T01:38:30Z",
       "install": "herdr plugin install SimoneDaniotti/horchestra"
     },
     {
@@ -6157,7 +6174,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-08T07:47:39Z",
+      "pushed_at": "2026-12-09T07:29:16Z",
       "install": "herdr plugin install tifandotme/dotfiles"
     },
     {
@@ -6228,23 +6245,6 @@
       "also": [],
       "pushed_at": "2026-10-21T15:25:40Z",
       "install": "herdr plugin install 81zi/reficus"
-    },
-    {
-      "full_name": "alepar/herdr-threads",
-      "name": "herdr-threads",
-      "owner": "alepar",
-      "url": "https://github.com/alepar/herdr-threads",
-      "description": "durable group threads (aka message inbox) for your agents, cross-harness and cross-machine",
-      "note": "",
-      "stars": 6,
-      "language": "Rust",
-      "tags": [
-        "rust"
-      ],
-      "category": "agents",
-      "also": [],
-      "pushed_at": "2026-12-07T22:19:44Z",
-      "install": "herdr plugin install alepar/herdr-threads"
     },
     {
       "full_name": "allmight-ai/herdr-pet",
@@ -6349,7 +6349,7 @@
       ],
       "category": "forge",
       "also": [],
-      "pushed_at": "2026-12-08T05:04:18Z",
+      "pushed_at": "2026-12-09T06:37:57Z",
       "install": "herdr plugin install civitaspo/herdr-linear-agent"
     },
     {
@@ -6441,7 +6441,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-08T11:32:43Z",
+      "pushed_at": "2026-12-09T10:08:34Z",
       "install": "herdr plugin install forsakesoul/herdr-nakama"
     },
     {
@@ -7702,6 +7702,26 @@
       "also": [],
       "pushed_at": "2026-09-19T22:39:20Z",
       "install": "herdr plugin install pdalinis/herdr-disp-model"
+    },
+    {
+      "full_name": "qq88976321/herdr-copy-search",
+      "name": "herdr-copy-search",
+      "owner": "qq88976321",
+      "url": "https://github.com/qq88976321/herdr-copy-search",
+      "description": "regex and copycat pattern search with extrakto token extraction for herdr scrollback, landing in a tmux-style copy mode (OSC 52)",
+      "note": "",
+      "stars": 5,
+      "language": "Rust",
+      "tags": [
+        "copy-mode",
+        "rust",
+        "terminal",
+        "tmux"
+      ],
+      "category": "text",
+      "also": [],
+      "pushed_at": "2026-10-29T08:21:31Z",
+      "install": "herdr plugin install qq88976321/herdr-copy-search"
     },
     {
       "full_name": "rarce/herdr-crew",
@@ -9235,26 +9255,6 @@
       "install": "herdr plugin install purehate/herdr-plugin-picker"
     },
     {
-      "full_name": "qq88976321/herdr-copy-search",
-      "name": "herdr-copy-search",
-      "owner": "qq88976321",
-      "url": "https://github.com/qq88976321/herdr-copy-search",
-      "description": "regex and copycat pattern search with extrakto token extraction for herdr scrollback, landing in a tmux-style copy mode (OSC 52)",
-      "note": "",
-      "stars": 4,
-      "language": "Rust",
-      "tags": [
-        "copy-mode",
-        "rust",
-        "terminal",
-        "tmux"
-      ],
-      "category": "text",
-      "also": [],
-      "pushed_at": "2026-10-29T08:21:31Z",
-      "install": "herdr plugin install qq88976321/herdr-copy-search"
-    },
-    {
       "full_name": "quantk/herdr-review",
       "name": "herdr-review",
       "owner": "quantk",
@@ -9659,7 +9659,7 @@
         "forge",
         "automation"
       ],
-      "pushed_at": "2026-12-08T17:22:01Z",
+      "pushed_at": "2026-12-09T10:11:29Z",
       "install": "herdr plugin install zhuravel/magnum"
     },
     {
@@ -9972,7 +9972,7 @@
       "also": [
         "text"
       ],
-      "pushed_at": "2026-12-07T18:32:26Z",
+      "pushed_at": "2026-12-09T10:34:41Z",
       "install": "herdr plugin install boraeresici/security-audit-kit"
     },
     {
@@ -10262,7 +10262,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-12-08T10:51:40Z",
+      "pushed_at": "2026-12-09T00:04:41Z",
       "install": "herdr plugin install Desearch-ai/mcp-desearch"
     },
     {
@@ -10893,6 +10893,23 @@
       "install": "herdr plugin install inferst/herdr-review.nvim"
     },
     {
+      "full_name": "ismaelosuna7824/herdr-recent-workspaces",
+      "name": "herdr-recent-workspaces",
+      "owner": "ismaelosuna7824",
+      "url": "https://github.com/ismaelosuna7824/herdr-recent-workspaces",
+      "description": "Open Recent for Herdr — a fuzzy-filterable list of the folders you've opened as workspaces. Pick one to open or re-focus that workspace; browse the filesystem to open a new one.",
+      "note": "",
+      "stars": 3,
+      "language": "Go",
+      "tags": [
+        "go"
+      ],
+      "category": "finder",
+      "also": [],
+      "pushed_at": "2026-07-10T15:44:15Z",
+      "install": "herdr plugin install ismaelosuna7824/herdr-recent-workspaces"
+    },
+    {
       "full_name": "JacobAtchley/herdr-plugins",
       "name": "herdr-plugins",
       "owner": "JacobAtchley",
@@ -10945,6 +10962,30 @@
       "also": [],
       "pushed_at": "2026-08-03T17:56:18Z",
       "install": "herdr plugin install jattento/herdr-multirepo"
+    },
+    {
+      "full_name": "jeremyhiggs/worktree-launcher",
+      "name": "worktree-launcher",
+      "owner": "jeremyhiggs",
+      "url": "https://github.com/jeremyhiggs/worktree-launcher",
+      "description": "git worktree launcher UI and CLI for herdr-core and rex",
+      "note": "",
+      "stars": 3,
+      "language": "JavaScript",
+      "tags": [
+        "git",
+        "herdr-app",
+        "herdr-core",
+        "herdr-mod",
+        "rex",
+        "rex-plugin",
+        "rex-terminal",
+        "worktrees"
+      ],
+      "category": "worktree",
+      "also": [],
+      "pushed_at": "2026-12-09T06:15:08Z",
+      "install": "herdr plugin install jeremyhiggs/worktree-launcher"
     },
     {
       "full_name": "jeromychu23/herdr-popupx",
@@ -11904,7 +11945,7 @@
       ],
       "category": "session",
       "also": [],
-      "pushed_at": "2026-12-05T09:27:06Z",
+      "pushed_at": "2026-12-09T10:53:54Z",
       "install": "herdr plugin install tonanywhere/pisolino"
     },
     {
@@ -12092,7 +12133,7 @@
       ],
       "category": "review",
       "also": [],
-      "pushed_at": "2026-12-08T16:51:24Z",
+      "pushed_at": "2026-12-08T23:33:32Z",
       "install": "herdr plugin install VilfredSikker/easy-review"
     },
     {
@@ -12161,6 +12202,27 @@
       ],
       "pushed_at": "2026-11-29T18:49:09Z",
       "install": "herdr plugin install voodootikigod/adlc-herdr"
+    },
+    {
+      "full_name": "WillowMist/herdr-bitwarden",
+      "name": "herdr-bitwarden",
+      "owner": "WillowMist",
+      "url": "https://github.com/WillowMist/herdr-bitwarden",
+      "description": "Fuzzy-search your Bitwarden vault and paste/copy credentials — a herdr port of tmux-bitwarden",
+      "note": "",
+      "stars": 3,
+      "language": "Shell",
+      "tags": [
+        "bitwarden",
+        "fzf",
+        "terminal",
+        "tmux",
+        "shell"
+      ],
+      "category": "finder",
+      "also": [],
+      "pushed_at": "2026-08-11T16:12:32Z",
+      "install": "herdr plugin install WillowMist/herdr-bitwarden"
     },
     {
       "full_name": "wraithyy/herdr-hintr",
@@ -13388,7 +13450,7 @@
       "also": [
         "review"
       ],
-      "pushed_at": "2026-12-08T17:09:24Z",
+      "pushed_at": "2026-12-08T23:19:56Z",
       "install": "herdr plugin install gronare/kebbie"
     },
     {
@@ -13724,23 +13786,6 @@
       "install": "herdr plugin install inoribea/herdr-goose-bridge"
     },
     {
-      "full_name": "ismaelosuna7824/herdr-recent-workspaces",
-      "name": "herdr-recent-workspaces",
-      "owner": "ismaelosuna7824",
-      "url": "https://github.com/ismaelosuna7824/herdr-recent-workspaces",
-      "description": "Open Recent for Herdr — a fuzzy-filterable list of the folders you've opened as workspaces. Pick one to open or re-focus that workspace; browse the filesystem to open a new one.",
-      "note": "",
-      "stars": 2,
-      "language": "Go",
-      "tags": [
-        "go"
-      ],
-      "category": "finder",
-      "also": [],
-      "pushed_at": "2026-07-10T15:44:15Z",
-      "install": "herdr plugin install ismaelosuna7824/herdr-recent-workspaces"
-    },
-    {
       "full_name": "iuhoay/herdr-break-pane",
       "name": "herdr-break-pane",
       "owner": "iuhoay",
@@ -13937,7 +13982,7 @@
       "also": [
         "agents"
       ],
-      "pushed_at": "2026-12-08T17:43:42Z",
+      "pushed_at": "2026-12-08T19:15:29Z",
       "install": "herdr plugin install jbutton/herdr-projects-legacy"
     },
     {
@@ -14003,30 +14048,6 @@
       "also": [],
       "pushed_at": "2026-12-08T06:05:11Z",
       "install": "herdr plugin install Jenish-Shobhit/codeMap"
-    },
-    {
-      "full_name": "jeremyhiggs/worktree-launcher",
-      "name": "worktree-launcher",
-      "owner": "jeremyhiggs",
-      "url": "https://github.com/jeremyhiggs/worktree-launcher",
-      "description": "git worktree launcher UI and CLI for herdr-core and rex",
-      "note": "",
-      "stars": 2,
-      "language": "JavaScript",
-      "tags": [
-        "git",
-        "herdr-app",
-        "herdr-core",
-        "herdr-mod",
-        "rex",
-        "rex-plugin",
-        "rex-terminal",
-        "worktrees"
-      ],
-      "category": "worktree",
-      "also": [],
-      "pushed_at": "2026-12-07T14:31:17Z",
-      "install": "herdr plugin install jeremyhiggs/worktree-launcher"
     },
     {
       "full_name": "jmarbutt/herdr-spaces-pr-status",
@@ -14224,7 +14245,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-05T08:31:06Z",
+      "pushed_at": "2026-12-09T00:35:22Z",
       "install": "herdr plugin install jzhao234/herdr-telegram"
     },
     {
@@ -14306,6 +14327,32 @@
       "also": [],
       "pushed_at": "2026-09-05T05:46:07Z",
       "install": "herdr plugin install kvkenyon/herdr-quota"
+    },
+    {
+      "full_name": "KyongSik-Yoon/agent-world",
+      "name": "agent-world",
+      "owner": "KyongSik-Yoon",
+      "url": "https://github.com/KyongSik-Yoon/agent-world",
+      "description": "3D village dashboard for AI coding agents (Claude Code, Codex, Antigravity) in herdr — spatial status, live terminal, plan/review cards, mobile PWA push reply, and multi-PC view.",
+      "note": "",
+      "stars": 2,
+      "language": "TypeScript",
+      "tags": [
+        "3d",
+        "agent-dashboard",
+        "ai-agents",
+        "antigravity",
+        "bun",
+        "claude-code",
+        "codex",
+        "coding-agent"
+      ],
+      "category": "remote",
+      "also": [
+        "monitor"
+      ],
+      "pushed_at": "2026-12-09T09:55:41Z",
+      "install": "herdr plugin install KyongSik-Yoon/agent-world"
     },
     {
       "full_name": "LeaveMyYard/herdr-inbox",
@@ -14731,7 +14778,7 @@
         "worktree",
         "session"
       ],
-      "pushed_at": "2026-12-07T21:21:14Z",
+      "pushed_at": "2026-12-09T02:24:22Z",
       "install": "herdr plugin install nicholasjstock/paneyard"
     },
     {
@@ -15223,7 +15270,7 @@
       ],
       "category": "session",
       "also": [],
-      "pushed_at": "2026-12-07T04:57:15Z",
+      "pushed_at": "2026-12-08T23:17:14Z",
       "install": "herdr plugin install Santiago-mnd/herdr-usage"
     },
     {
@@ -15547,7 +15594,7 @@
         "forge",
         "monitor"
       ],
-      "pushed_at": "2026-12-07T05:59:36Z",
+      "pushed_at": "2026-12-09T02:50:42Z",
       "install": "herdr plugin install tferreira/herdr-pr-ops"
     },
     {
@@ -15803,7 +15850,7 @@
       ],
       "category": "finder",
       "also": [],
-      "pushed_at": "2026-12-07T14:38:50Z",
+      "pushed_at": "2026-12-09T05:41:07Z",
       "install": "herdr plugin install vrwolf1004/herdr-obsidian"
     },
     {
@@ -15822,27 +15869,6 @@
       "also": [],
       "pushed_at": "2026-10-10T03:29:29Z",
       "install": "herdr plugin install webframp/shelley-herdr"
-    },
-    {
-      "full_name": "WillowMist/herdr-bitwarden",
-      "name": "herdr-bitwarden",
-      "owner": "WillowMist",
-      "url": "https://github.com/WillowMist/herdr-bitwarden",
-      "description": "Fuzzy-search your Bitwarden vault and paste/copy credentials — a herdr port of tmux-bitwarden",
-      "note": "",
-      "stars": 2,
-      "language": "Shell",
-      "tags": [
-        "bitwarden",
-        "fzf",
-        "terminal",
-        "tmux",
-        "shell"
-      ],
-      "category": "finder",
-      "also": [],
-      "pushed_at": "2026-08-11T16:12:32Z",
-      "install": "herdr plugin install WillowMist/herdr-bitwarden"
     },
     {
       "full_name": "wraithyy/herdr-waypoint",
@@ -17169,7 +17195,7 @@
       "also": [
         "review"
       ],
-      "pushed_at": "2026-12-02T21:16:03Z",
+      "pushed_at": "2026-12-09T10:05:11Z",
       "install": "herdr plugin install DnzzL/herdr-docket"
     },
     {
@@ -17391,7 +17417,7 @@
       ],
       "category": "notify",
       "also": [],
-      "pushed_at": "2026-11-24T03:50:46Z",
+      "pushed_at": "2026-12-09T10:07:54Z",
       "install": "herdr plugin install fulanto/herdr-oncall"
     },
     {
@@ -17490,6 +17516,28 @@
       "also": [],
       "pushed_at": "2026-09-21T08:56:11Z",
       "install": "herdr plugin install grooni/herdr-paste-image"
+    },
+    {
+      "full_name": "gtapps/herdr-hermitd",
+      "name": "herdr-hermitd",
+      "owner": "gtapps",
+      "url": "https://github.com/gtapps/herdr-hermitd",
+      "description": "herdr plugin: a pane for every hermitd resident, with live state and background helpers",
+      "note": "",
+      "stars": 1,
+      "language": "TypeScript",
+      "tags": [
+        "ai-agents",
+        "bun",
+        "claude-code",
+        "hermitd",
+        "tmux",
+        "typescript"
+      ],
+      "category": "agents",
+      "also": [],
+      "pushed_at": "2026-12-08T00:14:07Z",
+      "install": "herdr plugin install gtapps/herdr-hermitd"
     },
     {
       "full_name": "H3xept/herdr-ingest",
@@ -18138,32 +18186,6 @@
       "install": "herdr plugin install kuwa72/herdr-focus-attention"
     },
     {
-      "full_name": "KyongSik-Yoon/agent-world",
-      "name": "agent-world",
-      "owner": "KyongSik-Yoon",
-      "url": "https://github.com/KyongSik-Yoon/agent-world",
-      "description": "3D village dashboard for AI coding agents (Claude Code, Codex, Antigravity) in herdr — spatial status, live terminal, plan/review cards, mobile PWA push reply, and multi-PC view.",
-      "note": "",
-      "stars": 1,
-      "language": "TypeScript",
-      "tags": [
-        "3d",
-        "agent-dashboard",
-        "ai-agents",
-        "antigravity",
-        "bun",
-        "claude-code",
-        "codex",
-        "coding-agent"
-      ],
-      "category": "remote",
-      "also": [
-        "monitor"
-      ],
-      "pushed_at": "2026-12-08T04:01:00Z",
-      "install": "herdr plugin install KyongSik-Yoon/agent-world"
-    },
-    {
       "full_name": "kyrosle/shop-plugin",
       "name": "shop-plugin",
       "owner": "kyrosle",
@@ -18491,7 +18513,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-08T17:27:43Z",
+      "pushed_at": "2026-12-09T10:49:13Z",
       "install": "herdr plugin install MrBogomips/herdr-tools"
     },
     {
@@ -19169,25 +19191,6 @@
       "install": "herdr plugin install SpaceK33z/herdr-worktrees"
     },
     {
-      "full_name": "spiritsack/herdr-jira-worktree",
-      "name": "herdr-jira-worktree",
-      "owner": "spiritsack",
-      "url": "https://github.com/spiritsack/herdr-jira-worktree",
-      "description": "herdr plugin: prompt for a Jira ticket, open/reuse a matching git worktree, and prefill it into a fresh Claude Code session",
-      "note": "",
-      "stars": 1,
-      "language": "Shell",
-      "tags": [
-        "shell"
-      ],
-      "category": "worktree",
-      "also": [
-        "forge"
-      ],
-      "pushed_at": "2026-08-24T11:58:04Z",
-      "install": "herdr plugin install spiritsack/herdr-jira-worktree"
-    },
-    {
       "full_name": "spucman/herdr-wt",
       "name": "herdr-wt",
       "owner": "spucman",
@@ -19734,7 +19737,7 @@
       "also": [
         "worktree"
       ],
-      "pushed_at": "2026-12-08T17:08:05Z",
+      "pushed_at": "2026-12-09T11:11:07Z",
       "install": "herdr plugin install ZviBaratz/herdr-draft"
     },
     {
