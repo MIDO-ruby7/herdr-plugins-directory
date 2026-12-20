@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 17:21 UTC",
+  "generated_at": "2026-12-20 21:36 UTC",
   "source": "GitHub repositories tagged `herdr-plugin`",
   "categories": [
     {
@@ -173,7 +173,7 @@
       "url": "https://github.com/zenbu-labs/terminal-browser",
       "description": "A real browser inside your terminal",
       "note": "",
-      "stars": 5451,
+      "stars": 5454,
       "language": "Rust",
       "tags": [
         "browser",
@@ -187,7 +187,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-12-20T14:13:29Z",
+      "pushed_at": "2026-12-20T21:24:31Z",
       "install": "herdr plugin install zenbu-labs/terminal-browser"
     },
     {
@@ -197,7 +197,7 @@
       "url": "https://github.com/strukto-ai/mirage",
       "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
       "note": "",
-      "stars": 4063,
+      "stars": 4065,
       "language": "TypeScript",
       "tags": [
         "agent-sandbox",
@@ -211,7 +211,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-20T17:13:25Z",
+      "pushed_at": "2026-12-20T21:07:08Z",
       "install": "herdr plugin install strukto-ai/mirage"
     },
     {
@@ -235,7 +235,7 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-20T17:17:25Z",
+      "pushed_at": "2026-12-20T21:33:09Z",
       "install": "herdr plugin install ovis-sh/ovis"
     },
     {
@@ -308,7 +308,7 @@
       "url": "https://github.com/eugenioenko/ttt",
       "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
       "note": "",
-      "stars": 1430,
+      "stars": 1434,
       "language": "Go",
       "tags": [
         "cli",
@@ -322,7 +322,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-20T16:34:23Z",
+      "pushed_at": "2026-12-20T20:49:45Z",
       "install": "herdr plugin install eugenioenko/ttt"
     },
     {
@@ -380,7 +380,7 @@
       "url": "https://github.com/ZingerLittleBee/Heeler",
       "description": "iPhone & iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.",
       "note": "",
-      "stars": 1039,
+      "stars": 1040,
       "language": "Swift",
       "tags": [
         "claude-code",
@@ -394,7 +394,7 @@
       ],
       "category": "notify",
       "also": [],
-      "pushed_at": "2026-12-20T17:16:33Z",
+      "pushed_at": "2026-12-20T17:29:35Z",
       "install": "herdr plugin install ZingerLittleBee/Heeler"
     },
     {
@@ -1003,7 +1003,7 @@
       "url": "https://github.com/aemrebarut/herdr-dagr",
       "description": "Your agent swarm as a live DAG: an orchestration graph with attempts, review gates, and evidence, in a herdr split pane.",
       "note": "",
-      "stars": 162,
+      "stars": 163,
       "language": "Rust",
       "tags": [
         "agents",
@@ -1102,7 +1102,7 @@
       "also": [
         "automation"
       ],
-      "pushed_at": "2026-12-19T12:15:43Z",
+      "pushed_at": "2026-12-20T18:53:23Z",
       "install": "herdr plugin install crmne/takt"
     },
     {
@@ -1648,30 +1648,6 @@
       "install": "herdr plugin install DnzzL/herdr-automations"
     },
     {
-      "full_name": "fullerzz/herdr-plugin-sesh",
-      "name": "herdr-plugin-sesh",
-      "owner": "fullerzz",
-      "url": "https://github.com/fullerzz/herdr-plugin-sesh",
-      "description": "Sesh-style workspace picker TUI for Herdr. Integrates with zoxide to create workspaces from commonly used directories.",
-      "note": "",
-      "stars": 54,
-      "language": "Go",
-      "tags": [
-        "bubbletea",
-        "herdr-mod",
-        "sesh",
-        "tui",
-        "zoxide",
-        "go"
-      ],
-      "category": "finder",
-      "also": [
-        "layout"
-      ],
-      "pushed_at": "2026-12-20T01:48:44Z",
-      "install": "herdr plugin install fullerzz/herdr-plugin-sesh"
-    },
-    {
       "full_name": "ChmaraX/herdr-chat",
       "name": "herdr-chat",
       "owner": "ChmaraX",
@@ -1691,6 +1667,30 @@
       "also": [],
       "pushed_at": "2026-12-16T22:02:53Z",
       "install": "herdr plugin install ChmaraX/herdr-chat"
+    },
+    {
+      "full_name": "fullerzz/herdr-plugin-sesh",
+      "name": "herdr-plugin-sesh",
+      "owner": "fullerzz",
+      "url": "https://github.com/fullerzz/herdr-plugin-sesh",
+      "description": "Sesh-style workspace picker TUI for Herdr. Integrates with zoxide to create workspaces from commonly used directories.",
+      "note": "",
+      "stars": 53,
+      "language": "Go",
+      "tags": [
+        "bubbletea",
+        "herdr-mod",
+        "sesh",
+        "tui",
+        "zoxide",
+        "go"
+      ],
+      "category": "finder",
+      "also": [
+        "layout"
+      ],
+      "pushed_at": "2026-12-20T01:48:44Z",
+      "install": "herdr plugin install fullerzz/herdr-plugin-sesh"
     },
     {
       "full_name": "lararosekelley/dotfiles",
@@ -2032,23 +2032,6 @@
       "install": "herdr plugin install kccarlos/herdr-sheepdog"
     },
     {
-      "full_name": "speardragon/herdr-yazi",
-      "name": "herdr-yazi",
-      "owner": "speardragon",
-      "url": "https://github.com/speardragon/herdr-yazi",
-      "description": "Open Yazi in a herdr pane",
-      "note": "",
-      "stars": 37,
-      "language": "Shell",
-      "tags": [
-        "shell"
-      ],
-      "category": "files",
-      "also": [],
-      "pushed_at": "2026-08-19T14:13:28Z",
-      "install": "herdr plugin install speardragon/herdr-yazi"
-    },
-    {
       "full_name": "CodeForBreakfast/beady-eye",
       "name": "beady-eye",
       "owner": "CodeForBreakfast",
@@ -2143,6 +2126,23 @@
       "also": [],
       "pushed_at": "2026-06-24T16:02:52Z",
       "install": "herdr plugin install madarco/agentbox-herdr-plugin"
+    },
+    {
+      "full_name": "speardragon/herdr-yazi",
+      "name": "herdr-yazi",
+      "owner": "speardragon",
+      "url": "https://github.com/speardragon/herdr-yazi",
+      "description": "Open Yazi in a herdr pane",
+      "note": "",
+      "stars": 36,
+      "language": "Shell",
+      "tags": [
+        "shell"
+      ],
+      "category": "files",
+      "also": [],
+      "pushed_at": "2026-08-19T14:13:28Z",
+      "install": "herdr plugin install speardragon/herdr-yazi"
     },
     {
       "full_name": "StructuPath/herdr-browser",
@@ -2491,7 +2491,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-20T08:41:42Z",
+      "pushed_at": "2026-12-20T20:39:44Z",
       "install": "herdr plugin install ivanarama/PromptPilot"
     },
     {
@@ -2827,30 +2827,8 @@
       ],
       "category": "remote",
       "also": [],
-      "pushed_at": "2026-12-20T17:20:44Z",
+      "pushed_at": "2026-12-20T19:23:13Z",
       "install": "herdr plugin install afloury/wherdr"
-    },
-    {
-      "full_name": "speardragon/herdr-command-center",
-      "name": "herdr-command-center",
-      "owner": "speardragon",
-      "url": "https://github.com/speardragon/herdr-command-center",
-      "description": "One keybinding for every command — a herdr popup that lists the commands you registered, runs them by arrow key or number, and closes itself before the command fires.",
-      "note": "",
-      "stars": 21,
-      "language": "JavaScript",
-      "tags": [
-        "command-palette",
-        "nodejs",
-        "terminal",
-        "toml",
-        "tui",
-        "javascript"
-      ],
-      "category": "navigate",
-      "also": [],
-      "pushed_at": "2026-10-19T05:24:15Z",
-      "install": "herdr plugin install speardragon/herdr-command-center"
     },
     {
       "full_name": "vjeantet/herdr-palette",
@@ -2925,6 +2903,28 @@
       "also": [],
       "pushed_at": "2026-10-18T05:04:32Z",
       "install": "herdr plugin install qintmb/herdr-theme-picker"
+    },
+    {
+      "full_name": "speardragon/herdr-command-center",
+      "name": "herdr-command-center",
+      "owner": "speardragon",
+      "url": "https://github.com/speardragon/herdr-command-center",
+      "description": "One keybinding for every command — a herdr popup that lists the commands you registered, runs them by arrow key or number, and closes itself before the command fires.",
+      "note": "",
+      "stars": 20,
+      "language": "JavaScript",
+      "tags": [
+        "command-palette",
+        "nodejs",
+        "terminal",
+        "toml",
+        "tui",
+        "javascript"
+      ],
+      "category": "navigate",
+      "also": [],
+      "pushed_at": "2026-10-19T05:24:15Z",
+      "install": "herdr plugin install speardragon/herdr-command-center"
     },
     {
       "full_name": "third774/herdr-last-workspace",
@@ -3237,7 +3237,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-20T17:19:33Z",
+      "pushed_at": "2026-12-20T21:24:48Z",
       "install": "herdr plugin install decocms/chat"
     },
     {
@@ -3848,7 +3848,7 @@
       ],
       "category": "other",
       "also": [],
-      "pushed_at": "2026-12-20T12:13:55Z",
+      "pushed_at": "2026-12-20T17:21:44Z",
       "install": "herdr plugin install MIDO-ruby7/herdr-plugins-directory"
     },
     {
@@ -3872,7 +3872,7 @@
       ],
       "category": "navigate",
       "also": [],
-      "pushed_at": "2026-12-20T02:06:45Z",
+      "pushed_at": "2026-12-20T18:42:37Z",
       "install": "herdr plugin install pivoshenko/musicforprogramming"
     },
     {
@@ -5793,7 +5793,7 @@
         "monitor",
         "remote"
       ],
-      "pushed_at": "2026-12-20T12:55:39Z",
+      "pushed_at": "2026-12-20T20:34:29Z",
       "install": "herdr plugin install CiroFeliu/Taxilane"
     },
     {
@@ -6588,7 +6588,7 @@
       ],
       "category": "agents",
       "also": [],
-      "pushed_at": "2026-12-20T17:02:23Z",
+      "pushed_at": "2026-12-20T17:45:04Z",
       "install": "herdr plugin install forsakesoul/nakama"
     },
     {
@@ -10978,7 +10978,7 @@
       "also": [
         "review"
       ],
-      "pushed_at": "2026-12-20T10:48:39Z",
+      "pushed_at": "2026-12-20T20:37:21Z",
       "install": "herdr plugin install gronare/kebbie"
     },
     {
@@ -12075,7 +12075,7 @@
       ],
       "category": "files",
       "also": [],
-      "pushed_at": "2026-12-18T19:57:21Z",
+      "pushed_at": "2026-12-20T20:37:40Z",
       "install": "herdr plugin install Quigleybits/frn"
     },
     {
@@ -12584,7 +12584,7 @@
       ],
       "category": "review",
       "also": [],
-      "pushed_at": "2026-12-20T17:02:39Z",
+      "pushed_at": "2026-12-20T17:58:16Z",
       "install": "herdr plugin install VilfredSikker/easy-review"
     },
     {
@@ -15284,7 +15284,7 @@
       ],
       "category": "review",
       "also": [],
-      "pushed_at": "2026-12-20T16:43:44Z",
+      "pushed_at": "2026-12-20T20:39:26Z",
       "install": "herdr plugin install Neeeek/seamdiff"
     },
     {
